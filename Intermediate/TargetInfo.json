@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "HW6",
+			"Path": "..\\Source\\HW6.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "HW6Editor",
+			"Path": "..\\Source\\HW6Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\HW6.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\HW6.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\HW6Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\UpgradeLog.htm" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\HW6">
+      <UniqueIdentifier>{18B9FC40-4F3B-3E49-9EB4-695DFE572302}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\HW6\HW6.Build.cs">
+      <Filter>Source\HW6</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\HW6\HW6.cpp">
+      <Filter>Source\HW6</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\HW6\HW6.h">
+      <Filter>Source\HW6</Filter>
+    </ClCompile>
+    <Filter Include="Source\HW6\Private">
+      <UniqueIdentifier>{C1427661-650A-3BDF-9770-BCCB834DA32C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\HW6\Private\HWActor.cpp">
+      <Filter>Source\HW6\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\HW6\Private\MoveActor.cpp">
+      <Filter>Source\HW6\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\HW6\Public">
+      <UniqueIdentifier>{CDA0DD1A-084E-3310-8400-DD4A690798D4}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\HW6\Public\HWActor.h">
+      <Filter>Source\HW6\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\HW6\Public\MoveActor.h">
+      <Filter>Source\HW6\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

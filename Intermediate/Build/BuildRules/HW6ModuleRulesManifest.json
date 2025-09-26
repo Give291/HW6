@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\UE5\\HW6\\Source\\HW6\\HW6.Build.cs",
+		"E:\\UE5\\HW6\\Source\\HW6.Target.cs",
+		"E:\\UE5\\HW6\\Source\\HW6Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
